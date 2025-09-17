@@ -1,0 +1,23 @@
+{
+  // Tailwind classes ke liye quick suggestions enable karo
+  "editor.quickSuggestions": {
+    "strings": true
+  },
+
+  // Tailwind ko React aur JSX/TSX files me detect karne ke liye
+  "tailwindCSS.includeLanguages": {
+    "javascript": "javascript",
+    "javascriptreact": "javascriptreact",
+    "typescript": "typescript",
+    "typescriptreact": "typescriptreact",
+    "html": "html"
+  },
+
+  // CSS files ko Tailwind ke hisaab se treat karo
+  "files.associations": {
+    "*.css": "tailwindcss"
+  },
+
+  // Tailwind linting aur validation enable
+  "tailwindCSS.validate": true
+}
